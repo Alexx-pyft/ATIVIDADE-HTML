@@ -1,0 +1,63 @@
+<header>
+
+<h1>Nego Ney</h1>
+<p>Conversation</p>
+
+</header>
+
+</body>
+
+<section>
+    <h2>World cup looser</h2>
+    <ol>
+    <li> Straight</li>
+    <li> Ney</li>
+    <li> Rich</li>
+    <li> Aesthetic</li>
+    <li> Salta Moita</li>
+    <li> Washington DC</li>  
+</ol>
+</section>
+
+
+<section>
+    FootNey
+    <br>
+    <img src="nego-ney.jpg" id="nego-ney" >
+    <img src="messi.webp" id="messi" hidden >
+</section>
+<footer id="bigfoot">
+    <h3>Olá, manito!</h3>
+
+    <button id="botao" onclick="saltamoita()">Messi?</button>
+</footer>
+
+<script>
+    let footer = document.getElementById("bigfoot");
+    let h1 = document.createElement("h1");
+    function saltamoita (){
+        footer.textContent = ""
+        h1.textContent = "Olá, brasileño!"
+        footer.appendChild(h1);
+        trocarNeyPorMessi();
+    } 
+    function trocarNeyPorMessi(){
+        let fotoNey = document.getElementById("nego-ney");
+        let fotoMessi = document.getElementById("messi");
+
+        fotoNey.hidden = true;
+        fotoMessi.hidden = false;
+    }
+</script>
+
+</body>
+
+
+
+
+
+
+
+
+
+
